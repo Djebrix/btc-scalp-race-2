@@ -7,7 +7,7 @@ Strategy (statistical mean reversion on multi-bar log returns, laddered):
   deviation of the same 60-bar returns). The z-score is the volatility
   normalisation: a move only counts as extreme relative to what the last
   two hours did.
-* Entry (fade): when z <= -1.5 the last hour fell far more than usual — an
+* Entry (fade): when z <= -1.55 the last hour fell far more than usual — an
   overreaction the bot fades by buying. No reference to recent highs or
   lows, no channel, no moving average, no MACD, no RSI anywhere in the
   entry rule. This is structurally different from dip-buying (a % drop
@@ -20,7 +20,7 @@ Strategy (statistical mean reversion on multi-bar log returns, laddered):
   tranches keep the per-fill price impact near 2 bps and turn one
   economic round trip into several filled orders.
 * Exit: one tranche per bar when the z-score reverts to >= 0, or the
-  position's cumulative log return reaches +1.0% (take profit) or
+  position's cumulative log return reaches +1.25% (take profit) or
   -0.30% (stop), or 30 bars have passed since the first fill (hard
   time-based exit). A tranche whose value fell below the $100 minimum
   notional empties the whole position instead. After the position
@@ -45,9 +45,9 @@ SYMBOL = "CBBTC"
 # Strategy parameters (tuned on the kit's dev window; see README).
 K_BARS = 60            # horizon of the log return being scored
 W_BARS = 120           # rolling window of K-bar returns for mean / sd
-Z_ENTRY = -1.5         # buy when the 60-bar return z-score is at or below this
+Z_ENTRY = -1.55        # buy when the 60-bar return z-score is at or below this
 Z_EXIT = 0.0           # sell tranches once the z-score has reverted to this
-TP_LOG = 0.0100        # take profit: cumulative log return since average entry
+TP_LOG = 0.0125        # take profit: cumulative log return since average entry
 SL_LOG = -0.0030       # stop loss: cumulative log return since average entry
 MAX_HOLD = 30          # hard time-based exit, bars since the first fill
 TRANCHE_QUOTE = 125_000_000   # $125 per tranche, in quote units (USDC, 6 dp)
