@@ -1,8 +1,8 @@
 # btc-scalp-race-2 — Z-Score Return-Reversal Scalper
 
-[![make.fun](https://make.fun/badge/Djebrix/btc-scalp-race-2)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![make.fun dev](https://make.fun/badge/Djebrix/btc-scalp-race-2/dev)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![make.fun race](https://make.fun/badge/Djebrix/btc-scalp-race-2/race)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/Djebrix/btc-scalp-race-2/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/Djebrix/btc-scalp-race-2/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 Entry for [BTC scalp race on 1-minute bars — btc-race-4h-20261201-1000](https://make.fun/bounty/btc-race-4h-20261201-1000): a trading bot for Coinbase Wrapped BTC (cbBTC) vs USDC on 1-minute bars, starting with $1,000 paper USDC.
 
